@@ -8,7 +8,10 @@ const config = ({
 	app: {
 		keys: env.array("APP_KEYS"),
 	},
-	proxy: true,
+	proxy: {
+		koa: true,
+		maxIpsCount: env.int("PROXY_MAX_IPS_COUNT", 1),
+	},
 });
 
 export default config;
