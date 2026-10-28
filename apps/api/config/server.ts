@@ -12,6 +12,9 @@ const config = ({
 		koa: true,
 		maxIpsCount: env.int("PROXY_MAX_IPS_COUNT", 1),
 	},
+	webhooks: {
+		populateRelations: env.bool("WEBHOOKS_POPULATE_RELATIONS", false),
+	},
 });
 
 export default config;
