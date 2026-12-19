@@ -35,4 +35,4 @@ jobs:
           storage-endpoint: ${{ vars.BUNNY_STORAGE_ENDPOINT }}
           directory-to-upload: apps/web/dist
           pull-zone-id: ${{ vars.BUNNY_PULL_ZONE_ID }}
-          access-key: ${{ secrets.BUNNY_ACCOUNT_API_KEY }}
+          access-key: ${{ secrets.BUNNY_API_KEY }}
